@@ -54,7 +54,7 @@
         <p class="eyebrow">Legal</p>
         <h1>Rollbook privacy policy</h1>
         <dl class="meta">
-        <div><dt>Last updated</dt><dd>11 November 2026</dd></div>
+        <div><dt>Last updated</dt><dd>4 December 2026</dd></div>
         <div><dt>Developer</dt><dd>Salmari Labs</dd></div>
         <div><dt>App</dt><dd>Rollbook: Teacher Planner (com.shortbudgets.rollbook)</dd></div>
         </dl>
@@ -74,6 +74,8 @@
             <li><a href="#if-your-school-gave-you-a-login">If your school gave you a login</a></li>
             <li><a href="#notifications">Notifications</a></li>
             <li><a href="#adverts-and-rollbook-pro">Adverts and Rollbook Pro</a></li>
+            <li><a href="#invites-feedback-and-earned-pro">Invites, feedback and earned Pro</a></li>
+            <li><a href="#how-we-count-installs">How we count installs</a></li>
             <li><a href="#who-else-handles-the-data">Who else handles the data</a></li>
             <li><a href="#students-and-children">Students and children</a></li>
             <li><a href="#deleting-your-account-and-your-data">Deleting your account and your data</a></li>
@@ -86,7 +88,7 @@
       <article class="prose">
       <section id="the-short-version" class="summary">
         <h2>The short version<a class="anchor" href="#the-short-version" aria-label="Link to this section">#</a></h2>
-        <p>Rollbook is a planner for teachers. If you create your own account, we store who you are and which school you named, so that you can sign in again. Your classroom itself, meaning your classes, students, registers, marks, lesson plans and timetable, stays on your phone and is never sent to us. On the free plan for teachers with their own account, the app shows a banner advert from Google AdMob; Rollbook Pro and school accounts have no adverts. The app has no analytics of its own.</p>
+        <p>Rollbook is a planner for teachers. If you create your own account, we store who you are and which school you named, so that you can sign in again. Your classroom itself, meaning your classes, students, registers, marks, lesson plans and timetable, stays on your phone and is never sent to us. On the free plan for teachers with their own account, the app shows adverts from Google AdMob; paid Rollbook Pro and school accounts have no adverts. Once a day the app also sends an anonymous note that it was opened, which is how we count installs; it carries no name, number or account.</p>
       </section>
       <section id="what-we-collect-when-you-create-an-account">
         <h2>What we collect when you create an account<a class="anchor" href="#what-we-collect-when-you-create-an-account" aria-label="Link to this section">#</a></h2>
@@ -96,7 +98,9 @@
         <li>your password, which is stored only as a one-way hash that cannot be read back;</li>
         <li>the name of your school, and its town or city, state or region and country;</li>
         <li>your main subject and your email address, if you choose to enter them;</li>
-        <li>the version of the app and the make and model of the phone you signed in on, and when you last signed in.</li>
+        <li>the version of the app and the make and model of the phone you signed in on, and when you last signed in;</li>
+        <li>the days on which the app signed you in or renewed your sign-in, so that we can count how many teachers use Rollbook;</li>
+        <li>a one-way code made from an identifier that Android gives Rollbook on your phone. The identifier itself is never sent and cannot be worked out from the code. We use it only to make sure each phone counts once for the invite and feedback rewards described below.</li>
         </ul>
         <p>We use this to sign you in, to let you sign in on a new phone, to answer you when you ask for help, and to understand which places and schools the app is being used in. We do not sell it, and we do not use it for advertising.</p>
       </section>
@@ -113,6 +117,7 @@
       <section id="if-your-school-gave-you-a-login">
         <h2>If your school gave you a login<a class="anchor" href="#if-your-school-gave-you-a-login" aria-label="Link to this section">#</a></h2>
         <p>Some schools run Rollbook for their staff. If you sign in with a username your school issued, the app reads your classes, students and timetable from your school's own database and saves your registers, marks and other work back to it. Your school decides what is kept there and for how long, and is responsible for that data; this policy does not replace your school's. A copy is kept on your phone so that the app works without a connection. Ask your school if you want that data changed or deleted.</p>
+        <p>When you sign in, the app sends your username and password to the Rollbook accounts service, which passes them to the school systems that work with Rollbook to find the one that issued them, and sends back only that school's answer. We do not keep your password. Your username, like the internet address the request came from, is used only to limit repeated sign-in attempts and is never kept with your account. After that, the app talks to your school's database directly.</p>
       </section>
       <section id="notifications">
         <h2>Notifications<a class="anchor" href="#notifications" aria-label="Link to this section">#</a></h2>
@@ -120,13 +125,33 @@
       </section>
       <section id="adverts-and-rollbook-pro">
         <h2>Adverts and Rollbook Pro<a class="anchor" href="#adverts-and-rollbook-pro" aria-label="Link to this section">#</a></h2>
-        <p>If you use Rollbook with an account you created yourself and have not subscribed to Rollbook Pro, the app shows a banner advert at the bottom of its main screens. Adverts are supplied by Google AdMob. To choose and measure them, Google may collect your phone's advertising ID, your approximate location from your IP address, and information about the device and how the advert was used, as described in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent before any advert is requested, and you can change your choice at any time under More, Ad privacy choices. You can also reset or delete your advertising ID in your phone's settings. Adverts never see your classroom: your classes, students, registers and marks are never sent to Google or to us.</p>
-        <p>School accounts never show adverts, and neither does Rollbook Pro.</p>
+        <p>If you use Rollbook with an account you created yourself and have not subscribed to Rollbook Pro, the app shows a banner advert at the bottom of its main screens and, now and then, a full-screen advert when you leave a screen you were only reading (never while you take a register or enter marks). You can also choose to watch a short advert to open reports and other extras for a while. Adverts are supplied by Google AdMob. To choose and measure them, Google may collect your phone's advertising ID, your approximate location from your IP address, and information about the device and how the advert was used, as described in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent before any advert is requested, and you can change your choice at any time under More, Ad privacy choices. You can also reset or delete your advertising ID in your phone's settings. Adverts never see your classroom: your classes, students, registers and marks are never sent to Google or to us.</p>
+        <p>School accounts never show adverts, and neither does a paid Rollbook Pro subscription. Rollbook Pro earned through invites or feedback (below) unlocks every feature but keeps a few adverts.</p>
         <p>Rollbook Pro is a subscription sold through Google Play. Google Play handles the payment; we never see your card or payment details. The app asks Google Play only whether a subscription is active, and to tie it to your Rollbook account the purchase carries a one-way code made from your account, never your name or number. You can cancel at any time in Google Play.</p>
+      </section>
+      <section id="invites-feedback-and-earned-pro">
+        <h2>Invites, feedback and earned Pro<a class="anchor" href="#invites-feedback-and-earned-pro" aria-label="Link to this section">#</a></h2>
+        <p>If you have your own account, you can earn days of Rollbook Pro by inviting other teachers or by telling us what you think of the app.</p>
+        <ul>
+        <li><strong>Invites.</strong> Your account has an invite code, and the link you share carries it. When a teacher installs Rollbook from your link, Google Play passes the code to the app, and when they create an account we record that you invited them. An invite counts once the new teacher has taken registers on three different days within two weeks. Until then, their app tells us the date of each day they took a register: only the date, never the register itself. To count each phone only once, the one-way phone code described above is kept with the invite. The teacher who invited you sees only how many teachers joined with their link and how many of those invites counted, never who.</li>
+        <li><strong>Feedback.</strong> The feedback form asks which feature you value most and lets you write a suggestion. We keep what you send with your account, and the one-way phone code, so that the reward is given only once. We read feedback to improve Rollbook.</li>
+        </ul>
+        <p>We never reward ratings or reviews on Google Play.</p>
+      </section>
+      <section id="how-we-count-installs">
+        <h2>How we count installs<a class="anchor" href="#how-we-count-installs" aria-label="Link to this section">#</a></h2>
+        <p>Once a day, when you open Rollbook, the app sends the Rollbook service a short note that it was opened. The note contains:</p>
+        <ul>
+        <li>a random number the app made when it was first opened, which is kept only by this app on this phone. It is not your advertising ID or your account, and clearing the app's data replaces it;</li>
+        <li>the app version, the Android version and the make and model of the phone;</li>
+        <li>the phone's language setting and the country in that setting (for example English, India). This comes from your settings, not your location;</li>
+        <li>how the app was installed, as Google Play reports it: for example from an invite link or a named campaign. It never includes an invite code.</li>
+        </ul>
+        <p>This note is not linked to your account, your name or your number. We use it only to count installs and how many phones use the app each day, by version, country and phone model. This happens for every kind of account, including school accounts, and the note contains nothing about your classroom.</p>
       </section>
       <section id="who-else-handles-the-data">
         <h2>Who else handles the data<a class="anchor" href="#who-else-handles-the-data" aria-label="Link to this section">#</a></h2>
-        <p>The accounts service runs on Supabase, a database hosting provider, which stores the account details listed above on our behalf. Requests travel over an encrypted connection (HTTPS). Like any internet service, the servers see the IP address a request comes from; we use it only to limit repeated sign-in attempts and do not keep it with your account. We share your details with nobody else, unless the law requires us to.</p>
+        <p>The accounts service runs on Supabase, a database hosting provider, which stores the account details, invites, feedback and install notes described above on our behalf. Requests travel over an encrypted connection (HTTPS). Like any internet service, the servers see the IP address a request comes from; we use it only to limit repeated sign-in attempts and do not keep it with your account. We share your details with nobody else, unless the law requires us to.</p>
       </section>
       <section id="students-and-children">
         <h2>Students and children<a class="anchor" href="#students-and-children" aria-label="Link to this section">#</a></h2>
@@ -134,7 +159,7 @@
       </section>
       <section id="deleting-your-account-and-your-data">
         <h2>Deleting your account and your data<a class="anchor" href="#deleting-your-account-and-your-data" aria-label="Link to this section">#</a></h2>
-        <p>You can delete your account at any time from inside the app: open More, tap your name at the top, then Delete account, and confirm with your password. That immediately and permanently removes your account, your sign-in sessions and the details listed above from our servers, and erases the app's data from your phone. If you can no longer use the app, see <a href="/rollbook/delete-account/">how to ask us to delete your account</a>.</p>
+        <p>You can delete your account at any time from inside the app: open More, tap your name at the top, then Delete account, and confirm with your password. That immediately and permanently removes your account, your sign-in sessions and the details listed above from our servers, and erases the app's data from your phone. Invites you made or accepted are deleted with it. Feedback you sent is kept, but no longer linked to you. Install notes were never linked to your account, so there is nothing of yours to remove there. If you can no longer use the app, see <a href="/rollbook/delete-account/">how to ask us to delete your account</a>.</p>
         <p>Uninstalling the app, or clearing its data in your phone's settings, removes everything stored on the phone but does not close your account.</p>
       </section>
       <section id="your-choices">
